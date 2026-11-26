@@ -15,3 +15,5 @@
 ## Attached To
 - [[EC2Role]]
 - [[LambdaRole]]
+- [[EC2Group]]
+- [[LambdaGroup]]

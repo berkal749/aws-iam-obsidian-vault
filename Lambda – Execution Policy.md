@@ -31,3 +31,4 @@
 
 ## Attached To
 - [[LambdaRole]]
+- [[LambdaGroup]]
