@@ -6,6 +6,12 @@ The goal of this README is to teach you IAM **from scratch** using the notes in 
 
 > **Safety note:** Every identifier in this vault is a placeholder (`REGION`, `ACCOUNT_ID`, `FUNCTION_NAME`, `TABLE_NAME`, `KEY_ID`, `nexora-*`). There are no real account IDs, access keys, or ARNs. The repository is public, so keep it that way.
 
+## Architecture at a glance
+
+![AWS IAM access architecture](<AWS IAM Access Architecture.png>)
+
+The diagram above shows how the identities and policies in this vault fit together: which principals assume each role, which policies are attached to each identity, and where the resource-based permission fits. Use it as a map while you work through the modules below.
+
 ---
 
 ## Table of contents
