@@ -16,7 +16,12 @@
         "ec2:StartInstances",
         "ec2:StopInstances"
       ],
-      "Resource": "arn:aws:ec2:REGION:ACCOUNT_ID:instance/*"
+      "Resource": "arn:aws:ec2:REGION:ACCOUNT_ID:instance/*",
+      "Condition": {
+        "StringEquals": {
+          "aws:ResourceTag/Environment": "dev"
+        }
+      }
     }
   ]
 }

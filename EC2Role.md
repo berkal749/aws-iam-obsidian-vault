@@ -8,3 +8,7 @@ Allows the application server to access required AWS resources.
 - [[EC2 – S3 Read Policy]]
 - [[EC2 – Database Secret Access Policy]]
 - [[Explicit Deny – S3 Delete]]
+- [[EC2 – CloudWatch Agent Policy]]
+
+## Trust Policy
+- [[EC2Role – Trust Policy]]

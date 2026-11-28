@@ -12,6 +12,9 @@
   ]
 }
 
+## Duplicate Of
+- [[S3ReadPolicy]]
+
 ## Attached To
 - [[EC2Role]]
 - [[EC2Group]]

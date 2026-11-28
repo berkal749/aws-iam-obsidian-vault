@@ -10,3 +10,6 @@ IAM user groups contain IAM users, not roles. Members inherit the policies attac
 - [[LambdaRole]]
 
 Comparison edge only — roles are not members of IAM groups.
+
+## Note
+IAM groups contain human users, not services. These policies are meant for roles. Keep attached for modeling only.
